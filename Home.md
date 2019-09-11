@@ -12,7 +12,7 @@
 <script src="https://cdn.jsdelivr.net/gh/gzlock/danplayer/dist/danplayer.umd.min.js"></script>
 ```
 
-
+<!--
 # 针对开发人员
 
 ### NPM(TODO)
@@ -39,3 +39,4 @@ yarn run build-lib
 ```
 yarn run lint
 ```
+-->
