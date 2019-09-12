@@ -12,7 +12,6 @@
 <script src="https://cdn.jsdelivr.net/gh/gzlock/danplayer/dist/danplayer.umd.min.js"></script>
 ```
 
-<!--
 # 针对开发人员
 
 ### NPM(TODO)
@@ -25,7 +24,7 @@ npm install danplayer
 yarn install
 ```
 
-#### 启动热更新的开发模式
+#### 启动热更新的网页开发模式
 ```
 yarn run serve
 ```
@@ -34,9 +33,3 @@ yarn run serve
 ```
 yarn run build-lib
 ```
-
-#### 检修代码格式
-```
-yarn run lint
-```
--->
