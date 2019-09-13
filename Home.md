@@ -2,19 +2,21 @@
 
 ### HTML
 ```html
-<!--如果需要播放HLS格式的视频资源，必须引入hls.js-->
+<!--如果需要播放HLS格式的视频资源，必须加载hls.js-->
 <script src="https://cdn.jsdelivr.net/npm/hls.js@0.12.4/dist/hls.min.js"></script>
 
-<!--如果需要播放MPD格式的视频资源，必须引入dash.js-->
+<!--如果需要播放MPD格式的视频资源，必须加载dash.js-->
 <script src="https://cdn.jsdelivr.net/npm/dashjs@3.0.0/dist/dash.mediaplayer.min.js"></script>
 
-<!--引入DanPlayer的js-->
-<script src="https://cdn.jsdelivr.net/gh/gzlock/danplayer/dist/danplayer.umd.min.js"></script>
+<!--加载DanPlayer的js-->
+<script src="https://cdn.jsdelivr.net/npm/danplayer/danplayer.umd.min.js"></script>
+<!--加载DanPlayer的css-->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/danplayer/danplayer.css">
 ```
 
 # 针对开发人员
 
-### NPM(TODO)
+### NPM
 ```
 npm install danplayer
 ```
