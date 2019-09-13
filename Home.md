@@ -1,4 +1,4 @@
-# 在网页使用DanPlayer(推荐)
+# 在网页使用DanPlayer
 
 ### HTML
 ```html
@@ -12,6 +12,10 @@
 <script src="https://cdn.jsdelivr.net/npm/danplayer/danplayer.umd.min.js"></script>
 <!--加载DanPlayer的css-->
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/danplayer/danplayer.css">
+...
+<script>
+const player = new danplayer.Player({})
+</script>
 ```
 
 ### NPM
