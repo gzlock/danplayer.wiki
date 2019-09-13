@@ -14,15 +14,17 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/danplayer/danplayer.css">
 ```
 
-# 针对开发人员
-
 ### NPM
 ```
 npm install danplayer
 ```
 
-#### 安装依赖
+# 二次开发流程
+
+#### 克隆项目到本地，安装依赖
 ```
+git clone https://github.com/gzlock/danplayer.git
+cd ./danplayer
 yarn install
 ```
 
