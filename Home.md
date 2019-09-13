@@ -14,7 +14,9 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/danplayer/danplayer.css">
 ...
 <script>
-const player = new danplayer.Player({})
+const $video = document.querySelector('...')
+// 具体的配置参数说明请看wiki的参数列表
+const player = new danplayer.Player($video)
 </script>
 ```
 
