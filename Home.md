@@ -22,7 +22,7 @@ const player = new danplayer.Player($video)
 ```
 npm install danplayer
 ```
-#### js项目(支持Vue,React)
+#### js项目(支持Vue，React)
 ```js
 import { Player } from 'danplayer'
 ...
