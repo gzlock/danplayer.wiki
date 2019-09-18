@@ -1,4 +1,4 @@
-# 在网页使用DanPlayer
+# 使用DanPlayer
 
 ### HTML
 ```html
