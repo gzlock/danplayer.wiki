@@ -1,5 +1,3 @@
-# 使用DanPlayer
-
 ### HTML
 ```html
 <!--如果需要播放HLS格式的视频资源，必须加载hls.js-->
