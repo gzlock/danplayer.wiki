@@ -22,22 +22,12 @@ const player = new danplayer.Player($video)
 ```
 npm install danplayer
 ```
-#### js项目(支持Vue，React)
+#### Javascript / Typescript 项目(支持Vue，React)
 ```js
 import { Player } from 'danplayer'
 ...
-const $container = ...
-const options = ...
-new Player($container，options)
-```
-
-#### typescript项目(支持Vue，React)
-```typescript
-import { Player } from 'danplayer'
-...
-const $container = ...
-const options = ...
-new Player($container，options)
+const $container = document.querySelector('网页元素')
+new Player($container)
 ```
 
 # 二次开发流程
