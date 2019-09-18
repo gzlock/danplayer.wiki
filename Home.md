@@ -10,8 +10,6 @@
 
 <!--加载DanPlayer的js-->
 <script src="https://cdn.jsdelivr.net/npm/danplayer/danplayer.umd.min.js"></script>
-<!--加载DanPlayer的css-->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/danplayer/danplayer.css">
 ...
 <script>
 const $video = document.querySelector('...')
@@ -23,6 +21,23 @@ const player = new danplayer.Player($video)
 ### NPM
 ```
 npm install danplayer
+```
+#### js项目(支持Vue,React)
+```js
+import { Player } from 'danplayer'
+...
+const $container = ...
+const options = ...
+new Player($container，options)
+```
+
+#### typescript项目(支持Vue，React)
+```typescript
+import { Player } from 'danplayer'
+...
+const $container = ...
+const options = ...
+new Player($container，options)
 ```
 
 # 二次开发流程
