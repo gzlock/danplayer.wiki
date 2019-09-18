@@ -12,9 +12,9 @@
 <script src="https://cdn.jsdelivr.net/npm/danplayer/danplayer.umd.min.js"></script>
 ...
 <script>
-const $video = document.querySelector('...')
+const $container = document.querySelector('...')
 // 具体的配置参数说明请看wiki的参数列表
-const player = new danplayer.Player($video)
+const player = new danplayer.Player($container, {})
 </script>
 ```
 
@@ -27,7 +27,7 @@ npm install danplayer
 import { Player } from 'danplayer'
 ...
 const $container = document.querySelector('网页元素')
-new Player($container)
+new Player($container, {})
 ```
 
 # 二次开发流程
