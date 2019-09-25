@@ -1,7 +1,10 @@
 本文适用于以下两个使用情况：
 ```typescript
 import { Player } from 'danplayer'
+// 构建参数
 const player = new Player($container, {参数})
+
+// 改变参数
 player.set({参数})
 ```
 
