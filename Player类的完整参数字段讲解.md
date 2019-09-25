@@ -4,7 +4,7 @@ import { Player } from 'danplayer'
 // 构建参数
 const player = new Player($container, {参数})
 
-// 改变参数
+// 改变设置
 player.set({参数})
 ```
 
