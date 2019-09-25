@@ -1,3 +1,10 @@
+本文适用于以下两个情况：
+```typescript
+import { Player } from 'danplayer'
+const player = new Player($container, {参数})
+player.set({参数})
+```
+
 以下内容为TypeScript
 
 ```typescript
