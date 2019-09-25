@@ -31,7 +31,7 @@ player.sendDanmaku({text:'弹幕内容'})
 // 批量填充弹幕
 player.fillDanmakus([{text:'弹幕1'}, {text:'弹幕2'}, {text:'弹幕3'}])
 
-// 修改播放器的设置
+// 修改播放器的设置，请查阅参数字段讲解 https://github.com/gzlock/danplayer/wiki/Player的完整参数字段讲解
 player.set({})
 ```
 
