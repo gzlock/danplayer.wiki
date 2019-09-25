@@ -49,7 +49,7 @@ player.options
 // 播放器正在播放的视频类型，有三个值
 // native 正在播放浏览器原生支持的视频
 // hls.js 正在播放HLS格式的视频
-// dash.js 正在播放dash格式的视频
+// dash.js 正在播放MPD格式的视频
 player.type
 
 // 视频的播放进度，取自player.$video.currentTime
