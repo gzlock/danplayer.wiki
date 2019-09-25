@@ -2,10 +2,10 @@
 
 ```typescript
 interface PlayerOptions {
-  // 直播模式，影响：视频进度条，播放时间
+  // 直播模式，影响：视频进度条，播放时间，默认为false，即普通的VOD视频模式
   live: boolean
 
-  // 音量
+  // 音量，默认为0.7
   volume: number
 
   // 是否自动播放，如果<video autoplay>video元素设置了autoplay，那将会设置为true
@@ -21,10 +21,10 @@ interface PlayerOptions {
   // 视频来源，也可以在<video src=""></video>的src设置
   src: string
 
-  // 是否允许全屏，影响到：双击视频画面全屏，播放器右下角的全屏按钮
+  // 是否允许全屏，影响到：双击视频画面全屏，播放器右下角的全屏按钮，默认为true
   fullScreen: boolean
 
-  // 是否显示DanPlayer底部控制栏发送弹幕的功能区域
+  // 是否显示DanPlayer底部控制栏发送弹幕的功能区域，默认为true
   danmakuForm: boolean
 
   // 唯一播放，当为true的话，会暂停其它DanPlayer实例的播放，默认为false
