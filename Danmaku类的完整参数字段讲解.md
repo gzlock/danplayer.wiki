@@ -1,3 +1,4 @@
+### 完整参数
 ```typescript
 {
     // 播放器内部没有用到这个字段
@@ -25,4 +26,31 @@
     // 不设置则默认为1
     type: 0
 }
+```
+
+### 本文适用于四个使用情况：
+```typescript
+// 发弹幕
+player.sendDanmaku({参数})
+// 批量填充弹幕
+player.fillDanmakus([{参数}, {参数}])
+
+// 监听播放器控制栏中发弹幕的功能
+player.set({ beforeSendDanmaku: async danmaku => {
+    // danmaku的数据为上文的参数结构
+    // 返回true 将弹幕渲染到屏幕
+    // 返回false 不渲染此弹幕到屏幕
+}})
+
+// 监听弹幕的鼠标右键菜单
+player.set({
+    danmaku:{
+        contextmenu: danmaku => {
+            // danmaku的数据为上文的参数结构
+            // 返回对象
+            return {'按钮名称1':()=>{},'按钮名称2':()=>{}}
+        }
+    }
+})
+
 ```
