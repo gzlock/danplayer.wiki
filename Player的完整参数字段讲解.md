@@ -1,4 +1,6 @@
-```
+以下内容为TypeScript
+
+```typescript
 interface PlayerOptions {
   // 直播模式，影响：视频进度条，播放时间
   live: boolean
@@ -19,19 +21,16 @@ interface PlayerOptions {
   // 视频来源，也可以在<video src=""></video>的src设置
   src: string
 
-  // iconfont.cn 使用Symbol方式的src网址
-  iconSrc: string
-
   // 是否允许全屏，影响到：双击视频画面全屏，播放器右下角的全屏按钮
   fullScreen: boolean
 
   // 是否显示DanPlayer底部控制栏发送弹幕的功能区域
   danmakuForm: boolean
 
-  // 唯一播放，当为true的话，暂停其它DanPlayer实例的播放，只允许当前的DanPlayer进行播放
+  // 唯一播放，当为true的话，会暂停其它DanPlayer实例的播放，默认为false
   unique: boolean
 
-  // 播放器的颜色，包括：视频进度条滑块，音量滑块，配置选项的高亮颜色
+  // 播放器的颜色，包括：视频进度条滑块，音量滑块，配置选项的高亮颜色，默认为#00a1d6
   color: string
 
   // 扩展按钮对象，name将会作为按钮的文本内容，对应的事件作为按钮的onclick事件
@@ -66,8 +65,7 @@ interface PlayerOptions {
       contextMenu: ((danmaku: Danmaku) => { [name: string]: () => void }) | undefined
   }
 }
-
-export enum LimitType {
+enum LimitType {
   UnLimited, // 不限
   UnOverlap, // 防重叠
   Percent25, // 25%的屏幕显示弹幕
