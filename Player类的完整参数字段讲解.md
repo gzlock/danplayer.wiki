@@ -1,4 +1,4 @@
-本文适用于以下两个情况：
+本文适用于以下两个使用情况：
 ```typescript
 import { Player } from 'danplayer'
 const player = new Player($container, {参数})
