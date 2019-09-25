@@ -10,13 +10,13 @@ const player = new Player($container)
 // 播放
 player.play()
 
-// 切换播放器的播放状态，播放->暂停，暂停->播放
+// 切换播放器的播放状态，播放<-->暂停
 player.toggle()
 
-// 切换播放器的全屏状态，非全屏->全屏，全屏->非全屏
+// 切换播放器的全屏状态，非全屏<-->全屏
 player.toggleFullScreen()
 
-// 重新计算播放器的大小，播放器内部已经监听了window.onresize事件调用resize()
+// 重新计算播放器的大小，播放器内部已经监听了window.onresize事件调用resize()，类似的需求请开发者不要再自行实现
 player.resize()
 
 // 销毁播放器，包括网页元素
