@@ -12,5 +12,5 @@
 
 ### [Danplayer Player类的属性和方法列表](https://github.com/gzlock/danplayer/wiki/Player类的属性与方法)
 
-### [Danplayer Danamku类的参数讲解](https://github.com/gzlock/danplayer/wiki/弹幕的完整数据字段讲解)
+### [Danplayer 弹幕的完整数据字段讲解](https://github.com/gzlock/danplayer/wiki/弹幕的完整数据字段讲解)
 
