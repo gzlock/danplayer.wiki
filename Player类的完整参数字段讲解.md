@@ -16,10 +16,10 @@ interface PlayerPublicOptions {
   // 是否启用直播模式，没有进度条，没有播放时间
   live: boolean
 
-  // 音量,0~1,默认为0.7
+  // 音量，0~1，默认为0.7
   volume: number
 
-  // 自动播放，不一定有效
+  // 自动播放，根据浏览器的差异不一定有效
   autoplay: boolean,
 
   // ui 的隐藏时间，毫秒
