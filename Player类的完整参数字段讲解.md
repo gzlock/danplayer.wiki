@@ -65,6 +65,8 @@ interface PlayerPublicOptions {
   // 丢失了hls.js提供的画质选项
   forceUse?: ForceUse,
 }
+
+// 限制弹幕显示的区域
 enum LimitType {
   UnLimited, // 不限
   UnOverlap, // 防重叠
@@ -72,10 +74,14 @@ enum LimitType {
   Half, // 50%的屏幕显示弹幕
   Percent75, // 75%的屏幕显示弹幕
 }
+
+// 是否强制使用Hls.js或者Dash.js
 enum ForceUse {
   Hls = 1,
   Dash = 2,
 }
+
+// 弹幕层的配置
 interface DanmakuLayerOptions {
   // 弹幕层的弹幕文字透明度，0~1，默认为1
   alpha: number
