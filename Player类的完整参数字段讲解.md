@@ -63,6 +63,7 @@ interface PlayerPublicOptions {
   // 强制启用hls.js或者dash.js
   // 多数用于移动平台，因为Android webview支持hls，导致不会使用hls.js
   // 丢失了hls.js提供的画质选项
+  // 默认留空即不使用
   forceUse?: ForceUse,
 }
 
