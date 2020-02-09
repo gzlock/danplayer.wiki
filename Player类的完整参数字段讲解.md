@@ -1,4 +1,5 @@
 以下内容为TypeScript
+
 本文适用于以下两个使用情况：
 ```typescript
 import { Player } from 'danplayer'
