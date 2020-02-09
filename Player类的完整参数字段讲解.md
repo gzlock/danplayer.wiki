@@ -1,3 +1,4 @@
+以下内容为TypeScript
 本文适用于以下两个使用情况：
 ```typescript
 import { Player } from 'danplayer'
@@ -8,72 +9,60 @@ const player = new Player($container, {参数})
 player.set({参数})
 ```
 
-以下内容为TypeScript
-
 ```typescript
-interface PlayerOptions {
-  // 直播模式，影响：视频进度条，播放时间，默认为false，即普通的VOD视频模式
+interface PlayerPublicOptions {
+
+  // 是否启用直播模式，没有进度条，没有播放时间
   live: boolean
 
-  // 音量，默认为0.7
+  // 音量,0~1,默认为0.7
   volume: number
 
-  // 是否自动播放，如果<video autoplay>video元素设置了autoplay，那将会设置为true
+  // 自动播放，不一定有效
   autoplay: boolean,
 
-  // ui 的隐藏时间
+  // ui 的隐藏时间，毫秒
   uiFadeOutDelay: number
 
-  // DanPlayer在网页中的寸尺大小
+  // 视频寸尺
   width: number | string
   height: number | string
 
   // 视频来源，也可以在<video src=""></video>的src设置
   src: string
 
-  // 是否允许全屏，影响到：双击视频画面全屏，播放器右下角的全屏按钮，默认为true
-  fullScreen: boolean
+  iconSrc: string
 
-  // 是否显示DanPlayer底部控制栏发送弹幕的功能区域，默认为true
-  danmakuForm: boolean
+  // 前进的秒数，毫秒
+  forward: number,
+  // 倒退的秒数，毫秒
+  backward: number,
 
-  // 唯一播放，当为true的话，会暂停其它DanPlayer实例的播放，默认为false
-  unique: boolean
-
-  // 播放器的颜色，包括：视频进度条滑块，音量滑块，配置选项的高亮颜色，默认为#00a1d6
-  color: string
-
-  // 扩展按钮对象，name将会作为按钮的文本内容，对应的事件作为按钮的onclick事件
+  // 扩展按钮
   extraButtons: { [name: string]: () => void }
 
-  // 只会在控制栏点击【发送】弹幕按钮后执行的Promise事件，会传入这次要发送的弹幕数据
-  // 返回true后会在屏幕上渲染这次发送的弹幕
-  // 返回false则不在屏幕上渲染这次发送的弹幕
-  beforeSendDanmaku: (danmaku: Danmaku) => Promise<boolean>
+  // 弹幕层的配置 DanmakuLayerOptions
+  danmaku: Partial<DanmakuLayerOptions>
 
-  // 弹幕层的配置
-  danmaku: {
-      // 全局，所有弹幕的透明度，范围在0～1，0为完全透明，1为不透明
-      alpha: number
+  // 是否需要全屏
+  fullScreen: boolean
 
-      // 全局，所有弹幕的字体大小，默认值为28
-      fontSize: number
+  // 是否显示播放器底部中间的弹幕输入框
+  danmakuForm: boolean
 
-      // 显示/隐藏【弹幕层】，包括【切换弹幕显示/隐藏的按钮】，默认为true
-      enable: boolean
+  // 唯一播放的播放器
+  unique: boolean
 
-      // 流动式弹幕(从右到左)的时间，以秒为单位(例如5.5)，数值越小越快
-      flowDuration: number
+  // 播放器的亮色，包括：进度条、进度滑块、音量滑块、音量条
+  color: string
 
-      // 固定式弹幕(视频顶部和底部)的隐藏时间，以秒为单位(例如5.5)
-      fadeoutDuration: number
+  // 发送弹幕前的事件
+  beforeSendDanmaku?: (danmaku: Danmaku) => Promise<boolean>
 
-      // 弹幕防重叠选项，见下方
-      limit: LimitType 
-
-      // 当触发弹幕的右键菜单前执行的**普通函数**，传入Danmaku类，返回以“按钮名称”为键，函数为值的对象
-      contextMenu: ((danmaku: Danmaku) => { [name: string]: () => void }) | undefined
-  }
+  // 强制启用hls.js或者dash.js
+  // 多数用于移动平台，因为Android webview支持hls，导致不会使用hls.js
+  // 丢失了hls.js提供的画质选项
+  forceUse?: ForceUse,
 }
 enum LimitType {
   UnLimited, // 不限
@@ -81,5 +70,25 @@ enum LimitType {
   Percent25, // 25%的屏幕显示弹幕
   Half, // 50%的屏幕显示弹幕
   Percent75, // 75%的屏幕显示弹幕
+}
+enum ForceUse {
+  Hls = 1,
+  Dash = 2,
+}
+interface DanmakuLayerOptions {
+  // 弹幕层的弹幕文字透明度，0~1，默认为1
+  alpha: number
+  // 是否显示弹幕层，默认为true
+  enable: boolean
+  // 流式弹幕的时间，毫秒
+  flowDuration: number
+  // 固定式弹幕的时间，毫秒
+  fadeoutDuration: number,
+  // 弹幕的字体大小
+  fontSize: number,
+  // 弹幕的显示区域限制
+  limit: LimitType // 防重叠选项
+  // 弹幕的右键菜单
+  contextMenu: ((danmaku: Danmaku) => { [name: string]: () => void }) | undefined
 }
 ```
