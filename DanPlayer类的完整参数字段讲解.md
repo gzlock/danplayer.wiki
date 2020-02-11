@@ -65,6 +65,9 @@ interface PlayerPublicOptions {
   // 丢失了hls.js提供的画质选项
   // 默认留空即不使用
   forceUse?: ForceUse,
+
+  // 配置界面文本
+  ui?: UiString,
 }
 
 // 限制弹幕显示的区域
@@ -98,5 +101,26 @@ interface DanmakuLayerOptions {
   limit: LimitType // 防重叠选项
   // 弹幕的右键菜单
   contextMenu: ((danmaku: Danmaku) => { [name: string]: () => void }) | undefined
+}
+
+// 不配置的项目使用默认文本
+class UiString {
+  live = '直播'
+  play = '播放'
+  pause = '暂停'
+  volume = '音量'
+  danmakuInputHint = '输入弹幕内容'
+  danmakuSend = '发送'
+  danmakuType = '类型'
+  danmakuTypeFlow = '流动'
+  danmakuTypeTopFixed = '顶部'
+  danmakuTypeBottomFixed = '底部'
+  danmakuColor = '颜色'
+  fullscreen = '全屏观看'
+  cancelFullscreen = '取消全屏'
+  switchQuality = '切换画质'
+  showDanmaku = '显示弹幕'
+  hideDanmaku = '隐藏弹幕'
+  autoQualitySelect = '自动'
 }
 ```
