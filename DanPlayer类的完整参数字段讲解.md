@@ -40,7 +40,7 @@ interface PlayerPublicOptions {
   backward: number,
 
   // 扩展按钮
-  extraButtons: { [name: string]: () => void }
+  extraButtons: { [name: string]: () => void } | HTMLElement[]
 
   // 弹幕层的配置 DanmakuLayerOptions
   danmaku: Partial<DanmakuLayerOptions>
@@ -68,6 +68,8 @@ interface PlayerPublicOptions {
 
   // 配置界面文本
   ui?: UiString,
+
+  preload?: 'none' | 'auto' | 'metadata'
 }
 
 // 限制弹幕显示的区域
