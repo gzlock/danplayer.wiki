@@ -70,6 +70,12 @@ interface PlayerPublicOptions {
   ui?: UiString,
 
   preload?: 'none' | 'auto' | 'metadata'
+
+  timeFormat? : 'hh:mm:ss'
+  // VOD播放时间格式化，默认值为hh:mm:ss
+  // h为小时，hh为当小时只有一位数时补一个0
+  // m为分钟，mm为当分钟只有一位数时补一个0
+  // s为秒，ss为当秒只有一位数时补一个0
 }
 
 // 限制弹幕显示的区域
