@@ -76,6 +76,10 @@ interface PlayerPublicOptions {
   // h为小时，hh为当小时只有一位数时补一个0
   // m为分钟，mm为当分钟只有一位数时补一个0
   // s为秒，ss为当秒只有一位数时补一个0
+
+  // 是否启用画中画按钮，默认为true
+  // 如果浏览器不支持画中画功能就不显示画中画按钮
+  pictureInPicture?: bool
 }
 
 // 限制弹幕显示的区域
