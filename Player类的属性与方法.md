@@ -16,6 +16,9 @@ player.toggle()
 // 切换播放器的全屏状态，非全屏<-->全屏
 player.toggleFullScreen()
 
+// 切换播放器的画中画状态，普通状态<-->画中画状态
+player.togglePictureInPicture()
+
 // 重新计算播放器的大小，播放器内部已经监听了window.onresize事件调用resize()，类似的需求请开发者不要再自行实现
 player.resize()
 
